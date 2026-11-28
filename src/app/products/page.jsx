@@ -11,12 +11,12 @@ import clsx from "clsx";
 
 const CATEGORIES = [
    { id: "all", label: "Full Catalog", icon: <FiGrid />, gradient: "from-brand-navy to-slate-800" },
-   { id: "fresh-vegetables", label: "Vegetables", icon: <FiPackage />, gradient: "from-emerald-600 to-teal-800" },
-   { id: "fresh-fruits", label: "Fresh Fruits", icon: <FiActivity />, gradient: "from-orange-500 to-red-700" },
    { id: "spices", label: "Premium Spices", icon: <FiZap />, gradient: "from-brand-gold to-orange-600" },
    { id: "rice", label: "Rice & Grains", icon: <FiBox />, gradient: "from-blue-600 to-indigo-800" },
-   { id: "dehydrated", label: "Dehydrated", icon: <FiCpu />, gradient: "from-slate-600 to-slate-900" },
    { id: "wheat-flour", label: "Wheat & Flour", icon: <FiShield />, gradient: "from-amber-600 to-yellow-800" },
+   { id: "dehydrated", label: "Dehydrated", icon: <FiCpu />, gradient: "from-slate-600 to-slate-900" },
+   { id: "fresh-fruits", label: "Fresh Fruits", icon: <FiActivity />, gradient: "from-orange-500 to-red-700" },
+   { id: "fresh-vegetables", label: "Vegetables", icon: <FiPackage />, gradient: "from-emerald-600 to-teal-800" },
 ];
 
 const ITEMS_PER_PAGE = 12;

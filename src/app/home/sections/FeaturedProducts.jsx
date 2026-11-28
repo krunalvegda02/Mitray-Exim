@@ -8,30 +8,6 @@ import { FiArrowRight, FiPackage, FiThermometer } from "react-icons/fi";
 export function FeaturedProducts() {
   const exportProducts = [
     {
-      category: "Fresh Fruits",
-      heading: "Fresh Fruits Exporter",
-      title: "Bhagwa Pomegranate (Ruby Red)",
-      slug: "pomegranate",
-      alt: "Fresh Pomegranate Exporter from India",
-      image: "https://res.cloudinary.com/dtkdcrra2/image/upload/f_auto,q_auto,w_800,c_fit/v1781534037/WhatsApp_Image_2026-06-15_at_10.54.12_vqww0s.jpg?q=80&w=2070&auto=format&fit=crop",
-      variety: "Bhagwa (Ruby Red)",
-      packaging: "3.5 kg / 4 kg cartons",
-      temp: "5°C – 7°C Reefer",
-      desc: "APEDA-certified Bhagwa pomegranates from Maharashtra and Gujarat orchards, distinguished by glossy deep red arils, soft seeds, high brix sweetness, and extended maritime shelf life."
-    },
-    {
-      category: "Fresh Vegetables",
-      heading: "Fresh Vegetables Exporter",
-      title: "Nashik Red Onion",
-      slug: "onion",
-      alt: "Fresh Red Onion Exporter from India",
-      image: "/products/shallot-background.jpg",
-      variety: "Nashik Red & Garwa Pink",
-      packaging: "10 kg / 25 kg mesh bags",
-      temp: "Ventilated Reefer",
-      desc: "Direct farm-sourced Nashik red and pink onions (45mm to 60mm+) sorted for high pungency, thick protective skin, and optimal moisture control for international wholesale distributors."
-    },
-    {
       category: "Pure Spices",
       heading: "Indian Spices Exporter",
       title: "Pure High-Curcumin Turmeric",
@@ -78,6 +54,30 @@ export function FeaturedProducts() {
       packaging: "20 kg / 25 kg poly-lined paper bags",
       temp: "Dry Ambient Storage",
       desc: "Advanced hot-air dehydrated white and red onion flakes, chopped kibbled pieces, and fine powders manufactured to international microbial and low-moisture specifications."
+    },
+    {
+      category: "Fresh Fruits",
+      heading: "Fresh Fruits Exporter",
+      title: "Bhagwa Pomegranate (Ruby Red)",
+      slug: "pomegranate",
+      alt: "Fresh Pomegranate Exporter from India",
+      image: "https://res.cloudinary.com/dtkdcrra2/image/upload/f_auto,q_auto,w_800,c_fit/v1781534037/WhatsApp_Image_2026-06-15_at_10.54.12_vqww0s.jpg?q=80&w=2070&auto=format&fit=crop",
+      variety: "Bhagwa (Ruby Red)",
+      packaging: "3.5 kg / 4 kg cartons",
+      temp: "5°C – 7°C Reefer",
+      desc: "APEDA-certified Bhagwa pomegranates from Maharashtra and Gujarat orchards, distinguished by glossy deep red arils, soft seeds, high brix sweetness, and extended maritime shelf life."
+    },
+    {
+      category: "Fresh Vegetables",
+      heading: "Fresh Vegetables Exporter",
+      title: "Nashik Red Onion",
+      slug: "onion",
+      alt: "Fresh Red Onion Exporter from India",
+      image: "/products/shallot-background.jpg",
+      variety: "Nashik Red & Garwa Pink",
+      packaging: "10 kg / 25 kg mesh bags",
+      temp: "Ventilated Reefer",
+      desc: "Direct farm-sourced Nashik red and pink onions (45mm to 60mm+) sorted for high pungency, thick protective skin, and optimal moisture control for international wholesale distributors."
     }
   ];
 
