@@ -70,7 +70,7 @@ export function InquiryForm() {
             <span className="text-gradient">PARTNERSHIP.</span>
           </h2>
           <p className="text-slate-500 text-sm md:text-lg font-medium max-w-2xl mx-auto leading-relaxed uppercase tracking-tight opacity-0 animate-reveal delay-300">
-            Connect with MITRAY EXIM to source premium quality fruits and vegetables directly from farms in India.
+            Connect with MITRAY EXIM to source authentic Indian spices, basmati rice, grains, and agricultural products directly from India.
           </p>
         </div>
 
@@ -116,7 +116,7 @@ export function InquiryForm() {
                   rows={4}
                   required
                   className="relative w-full bg-white/60 backdrop-blur-xl border border-white rounded-2xl px-8 py-5 focus:bg-white focus:shadow-2xl outline-none transition-all duration-700 text-brand-navy font-bold placeholder:text-slate-300 resize-none text-sm"
-                  placeholder="Specify variety (Vegetables/Fruits), volume, and destination port..."
+                  placeholder="Specify variety (Spices/Rice/Flour/Dehydrated), volume, and destination port..."
                 ></textarea>
               </div>
             </div>

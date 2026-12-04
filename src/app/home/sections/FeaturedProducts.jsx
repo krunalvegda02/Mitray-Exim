@@ -108,7 +108,7 @@ export function FeaturedProducts() {
           </h2>
 
           <p className="text-xs sm:text-base md:text-lg text-slate-600 font-medium max-w-3xl mx-auto leading-relaxed">
-            We export a comprehensive portfolio of APEDA and FSSAI certified agro-commodities directly from India&apos;s fertile harvesting belts — fresh fruits, vegetables, authentic spices, premium Basmati rice, stone-milled wheat flour, and dehydrated products with precision cold-chain and maritime container dispatch.
+            We export a comprehensive portfolio of APEDA and FSSAI certified agro-commodities directly from India&apos;s fertile harvesting belts — authentic Indian spices, premium Basmati rice, stone-milled wheat flour, dehydrated products, and fresh produce with precision cold-chain and maritime container dispatch.
           </p>
         </div>
 
@@ -189,7 +189,7 @@ export function FeaturedProducts() {
             href="/products"
             className="inline-flex items-center justify-center gap-2 sm:gap-3 px-5 sm:px-8 md:px-10 py-3 sm:py-4 bg-brand-navy text-white font-black text-[11px] sm:text-xs md:text-sm uppercase tracking-wider sm:tracking-widest rounded-xl hover:bg-brand-gold hover:text-brand-navy transition-all shadow-xl active:scale-95 w-full sm:w-auto"
           >
-            <span>Explore Complete Export Portfolio (Fruits, Vegetables, Spices, Rice, Flour)</span>
+            <span>Explore Complete Export Portfolio (Spices, Rice, Flour, Dehydrated, Produce)</span>
             <FiArrowRight className="shrink-0" />
           </Link>
         </div>

@@ -14,7 +14,7 @@ export function Hero() {
       <div className={clsx('absolute', 'inset-0', 'z-0')}>
         <Image 
           src="/homeHero.jpg" 
-          alt="Mitray - Leading Export Company in India | Fruits, Spices & Agricultural Products Exporter" 
+          alt="Mitray - Leading Export Company in India | Spices, Rice, Grains & Agricultural Products Exporter" 
           fill
           priority={true}
           quality={60}
@@ -46,7 +46,7 @@ export function Hero() {
               <div className={clsx('block', 'animate-reveal', 'delay-500', 'opacity-0', 'text-white/40', 'uppercase', 'text-base', 'sm:text-xl', 'md:text-2xl', 'mt-3', 'tracking-widest')}>
                 <TypeAnimation
                   sequence={[
-                    'FRUITS EXPORTER & SPICES SUPPLIER',
+                    'INDIAN SPICES & BASMATI RICE EXPORTER',
                     2500,
                     'AGRICULTURE PRODUCTS EXPORTER',
                     2500,
@@ -64,7 +64,7 @@ export function Hero() {
             </h1>
 
             <p className={clsx('text-xs', 'sm:text-sm', 'md:text-lg', 'lg:text-xl', 'text-slate-300', 'font-medium', 'max-w-4xl', 'mb-6', 'md:mb-10', 'leading-relaxed', 'animate-reveal', 'delay-300', 'opacity-0', 'uppercase', 'tracking-tight')}>
-              Mitray is a trusted merchant exporter and export company in Gujarat, India. We deliver premium <span className={clsx('text-white', 'font-black', 'decoration-brand-gold', 'decoration-2', 'underline', 'underline-offset-4', 'md:underline-offset-8')}>Fresh Fruits</span>, authentic Indian Spices, fresh Vegetables, and certified Agricultural Products to international importers worldwide.
+              Mitray is a trusted merchant exporter and export company in Gujarat, India. We deliver <span className={clsx('text-white', 'font-black', 'decoration-brand-gold', 'decoration-2', 'underline', 'underline-offset-4', 'md:underline-offset-8')}>Authentic Indian Spices</span>, Premium Basmati Rice, Wheat Flour, Dehydrated Foods, and certified Agricultural Products to international importers worldwide.
             </p>
 
             <div className={clsx('flex', 'flex-col', 'sm:flex-row', 'items-stretch', 'justify-center', 'sm:justify-start', 'gap-4', 'md:gap-6')}>

@@ -4,7 +4,7 @@ const reasons = [
   {
     number: "01",
     title: "India's Finest Produce",
-    text: "Sourcing premium vegetables, fresh fruits, and high-grade spices directly from India's most fertile agricultural regions.",
+    text: "Sourcing high-grade Indian spices, premium Basmati rice, grains, and agricultural commodities directly from India's most fertile regions.",
     gradient: "from-blue-500/80 to-cyan-500/80"
   },
   {
